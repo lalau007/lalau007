@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Laura
 
-<!--
-**lalau007/lalau007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Frontend Moodle Developer
 
-Here are some ideas to get you started:
+Especializada en el diseño, desarrollo y personalización
+de plataformas de formación Moodle LMS y Moodle Workplace.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías
+
+- HTML5
+- CSS3 y SCSS
+- Bootstrap
+- JavaScript
+- Mustache
+- Git
+
+### Áreas de interés
+
+- Desarrollo frontend
+- UX/UI Design
+- Accesibilidad web
+- Design Systems
+- E-learning
